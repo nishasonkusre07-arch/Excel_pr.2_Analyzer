@@ -233,6 +233,11 @@ After completing this project, I learned:
 - ✅ Builds confidence in using Excel functions.
 
 ---
+
+## Explanation video :
+
+https://drive.google.com/file/d/1rERfeb7UgWQflcZ2DNT5j5mOfeg4x3MD/view?usp=sharing
+
 ## connect with me:
 
   Linkedin : www.linkedin.com/in/nisha-sonkusre-283526415
